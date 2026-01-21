@@ -1,0 +1,33 @@
+:root {
+  --bg-main: #0f0d13;
+  --bg-card: #1a1625;
+  --button-color: #c77dff;
+  
+  --text-color: #f4f1fa;
+  --text-hint: #a89fbf;
+
+
+
+}
+
+.content-section.active {
+  display: flex;
+  opacity: 1;
+  pointer-events: auto;
+  position: relative;
+  z-index: 1;
+  transform: translateY(0);
+}
+
+.hidden {
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease;
+}

@@ -1,0 +1,46 @@
+/* ---------- GLOBAL ---------- */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;  /* esconde scroll horizontal */
+  overflow-y: auto;    /* rolagem vertical normal */
+  background-color: var(--bg-main);
+  color: var(--text-color);
+}
+
+#app, #content {
+  width: 100%;
+  height: auto;       /* deixa o site crescer conforme conteúdo */
+  overflow: visible;  /* permite rolagem natural da página */
+  position: relative;
+}
+
+.gallery-item img, .music-item iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- SECTIONS ---------- */
+#content {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.content-section {
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  display: none;
+}
+
+.content-section.active {
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}

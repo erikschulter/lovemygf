@@ -1,0 +1,51 @@
+header {
+  padding: 2rem 2rem;
+  margin: 0 auto;
+  text-align: center;
+  align-items: center;
+  max-width: 1200px;
+  
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem;
+  background-color: rgba(26, 22, 38, 0.6);
+  padding: 1rem;
+  border-radius: 999px;
+  
+
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(214, 165, 255, 0.08);
+}
+
+nav button {
+  background: transparent;
+  border: none;
+  padding: 1rem 1.5rem;
+  border-radius: 999px;
+
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  font-family: "Playfair Display", serif;
+  cursor: pointer;
+
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+nav button:hover {
+  background-color: rgba(214, 165, 255, 0.12);
+  color: #fff;
+  transform: scale(1.02) translateY(-1px);
+}
+
+nav button:active {
+  transform: scale(0.98) translateY(1px);
+}
+
+nav button.active {
+  background-color: rgba(214, 165, 255, 0.25);
+  color: #fff;
+}
