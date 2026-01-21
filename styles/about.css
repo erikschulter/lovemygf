@@ -62,14 +62,14 @@
 }
 
 .letter-body.active {
-  max-height: 2000px;      /* valor mais realista */
+  max-height: 3000px;      /* valor mais realista */
   opacity: 1;
 }
 
 .letter-body p {
   font-family: "Great Vibes", sans-serif;
   margin-bottom: 0;
-  font-size: 1.559rem;
+  font-size: 2rem;
   font-weight: 400;
-  letter-spacing: 0.1rem;
+  letter-spacing: 2.5px;
 }
